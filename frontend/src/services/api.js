@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const api = axios.create({
-  baseURL: "http://localhost:3000",
+  baseURL: "https://mkcloud-production-dc1a508a.up.railway.app",
 });
 
 export default api;
