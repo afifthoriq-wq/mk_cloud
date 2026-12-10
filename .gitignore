@@ -1,0 +1,33 @@
+
+# Node Modules
+node_modules/
+
+# Environment Variables
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build
+dist/
+build/
+
+# Vite
+.vite/
+
+# Prisma
+backend/prisma/dev.db
+backend/prisma/dev.db-journal
+
+# Backup
+backend_backup/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
